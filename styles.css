@@ -1,0 +1,15 @@
+body{ font-family: Arial, Helvetica, sans-serif; margin: 16px; background:#f7f7f7 }
+.app{ max-width:900px; margin:0 auto }
+.card{ background:#fff; padding:12px; border-radius:6px; margin-bottom:12px }
+.auth{ display:flex; gap:12px }
+input, textarea, select{ display:block; width:100%; padding:8px; margin:8px 0 }
+.topbar{ display:flex; justify-content:space-between; align-items:center }
+.task-list{ list-style:none; padding:0 }
+.task{ padding:8px; border-bottom:1px solid #eee }
+.task.high{ border-left:4px solid #e53e3e }
+.task.medium{ border-left:4px solid #f6ad55 }
+.task.low{ border-left:4px solid #68d391 }
+.meta{ font-size:12px; color:#666 }
+.actions{ margin-top:8px }
+.error{ color:#a00 }
+.info{ color:#060 }
